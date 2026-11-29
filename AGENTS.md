@@ -1,0 +1,24 @@
+# AGENTS — SigmaOS-provision-owner
+
+SigmaOS component: **SigmaOS-provision-owner**.
+
+Automated agents working on this component must:
+- Maintain bash compatibility (POSIX sh where possible).
+- Keep all code and documentation SigmaOS-native.
+- Follow SOLID, DRY, KISS, YAGNI principles.
+- Run `bash -n sigmaos-provision-owner` to verify syntax before committing.
+- Keep `COMPONENT.toml`, `README.md` (`## See Also`), and `tools-sigmaos.sh` up to date.
+
+## Build & Test
+
+```sh
+bash -n sigmaos-provision-owner
+```
+
+## Rules
+
+- GPL-3.0-or-later license.
+- No hardcoded secrets — env vars or secret manager only.
+- Fail-fast errors; secure defaults.
+- Exit statuses: 0 success, 1 unwind, 130 deferred provisioning.
+- Component manifest: `COMPONENT.toml`. Interconnect: `tools-sigmaos.sh`.

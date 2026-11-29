@@ -1,0 +1,30 @@
+# ---
+# schema: .sigmaos-component JSON schema
+# ---
+
+[component]
+name = "sigmaos-provision-owner"
+kind = "system_service"
+version = "1.0.0"
+format = "source"
+id = "sigmaos-provision-owner"
+license = "GPL-3.0-or-later"
+description = "SigmaOS first-boot provisioning — keyboard, user account, hostname, and timezone setup"
+
+[component.metadata]
+category = "sigmaos"
+branch = "main"
+docs = "github-wiki"
+
+[contract]
+provides = ["first_boot_provisioning"]
+depends_on = []
+
+[maturity]
+status = "Stable"
+test_evidence = "Runs via sigmaos-provision-owner.service on first boot"
+next_milestone = "cloud-init style datasource support"
+
+[capabilities]
+contract_version = "1.0.0"
+principles = ["DRY", "KISS", "SOLID"]
