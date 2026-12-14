@@ -11,13 +11,13 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Implementation:** Shell tool(s): sigmaos-provision-owner
 - **Language:** shell · **Maturity:** Stable
 - **Tests:** no `tests/` dir · **CI workflows:** 1
-- **Last commit:** ci: add least-privilege permissions, concurrency, timeout (2026-12-07)
+- **Last commit:** chore: track contract files (CHANGELOG/SECURITY/wiki staging) (2026-12-14)
 - **Working tree:** clean
 
 ## Connection status
 
 - **Origin:** https://github.com/AaryanSinghChauhan09/SigmaOS-provision-owner.git
-- **Unpushed commits:** 0
+- **Unpushed commits:** 2
 - **Registry:** declared in COMPONENTS.toml
 - **Interconnect:** `tools-sigmaos.sh` present
 - **Provides:** first_boot_provisioning
