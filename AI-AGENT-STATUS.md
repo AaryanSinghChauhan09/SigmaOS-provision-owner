@@ -8,8 +8,8 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-provision-owner
 - **Description:** SigmaOS first-boot provisioning — keyboard, user account, hostname, and timezone setup
-- **Implementation:** Shell tool(s): sigmaos-provision-owner
-- **Language:** shell · **Maturity:** Stable
+- **Implementation:** Rust crate — 1 source file(s), ~23 LOC
+- **Language:** rust · **Maturity:** Stable
 - **Tests:** no `tests/` dir · **CI workflows:** 1
 - **Last commit:** chore: track contract files (CHANGELOG/SECURITY/wiki staging) (2026-12-14)
 - **Working tree:** clean
@@ -17,7 +17,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Connection status
 
 - **Origin:** https://github.com/AaryanSinghChauhan09/SigmaOS-provision-owner.git
-- **Unpushed commits:** 2
+- **Unpushed commits:** 0
 - **Registry:** declared in COMPONENTS.toml
 - **Interconnect:** `tools-sigmaos.sh` present
 - **Provides:** first_boot_provisioning
