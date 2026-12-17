@@ -22,3 +22,7 @@ bash -n sigmaos-provision-owner
 - Fail-fast errors; secure defaults.
 - Exit statuses: 0 success, 1 unwind, 130 deferred provisioning.
 - Component manifest: `COMPONENT.toml`. Interconnect: `tools-sigmaos.sh`.
+
+## Repository Skill
+
+- Read `.agents/skills/sigmaos-provision-owner-maintenance/SKILL.md` before changing code, tests, manifests, or documentation.
