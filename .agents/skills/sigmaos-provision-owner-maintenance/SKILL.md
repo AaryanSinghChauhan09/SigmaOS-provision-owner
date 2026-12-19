@@ -1,6 +1,6 @@
 ---
 name: sigmaos-provision-owner-maintenance
-description: Maintain SigmaOS-provision-owner (sigmaos): SigmaOS first-boot provisioning — keyboard, user account, hostname, and timezone setup
+description: "Maintain SigmaOS-provision-owner (sigmaos): SigmaOS first-boot provisioning — keyboard, user account, hostname, and timezone setup"
 ---
 
 # SigmaOS-provision-owner Maintenance & Parity Skill
