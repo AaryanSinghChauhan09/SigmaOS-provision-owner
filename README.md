@@ -24,7 +24,7 @@ Part of the SigmaOS multi-repository component ecosystem.
 
 ## See Also
 
-- [[SigmaOS-install]] - System installer
-- [[SigmaOS-init-systemd]] - systemd init component
-- [[SigmaOS-ISO]] - The shipping Arch-based distribution image
-- [[SigmaOS-doctor]] - System diagnostics
+- [SigmaOS-install](https://github.com/AaryanSinghChauhan09/SigmaOS-install) - System installer
+- [SigmaOS-init-systemd](https://github.com/AaryanSinghChauhan09/SigmaOS-init-systemd) - systemd init component
+- [SigmaOS-ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO) - The shipping Arch-based distribution image
+- [SigmaOS-doctor](https://github.com/AaryanSinghChauhan09/SigmaOS-doctor) - System diagnostics
