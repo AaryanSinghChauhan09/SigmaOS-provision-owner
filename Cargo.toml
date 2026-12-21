@@ -3,7 +3,7 @@ name = "sigmaos-provision-owner"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS first-boot provisioning â keyboard, user account, hostname, and timezone setup"
+description = "SigmaOS first-boot provisioning — keyboard, user account, hostname, and timezone setup"
 [[bin]]
 name = "sigmaos-provision-owner"
 path = "src/main.rs"
