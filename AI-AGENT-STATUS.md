@@ -8,10 +8,10 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-provision-owner
 - **Description:** SigmaOS first-boot provisioning — keyboard, user account, hostname, and timezone setup
-- **Implementation:** Rust crate — 1 source file(s), ~50 LOC + shell tool(s): `sigmaos-provision-owner`
+- **Implementation:** Rust — 1 source file(s), ~50 LOC + 2 shell script(s), ~119 LOC + shell tool(s): `sigmaos-provision-owner`
 - **Language:** rust · **Maturity:** Stable
 - **Tests:** `tests/` present · **CI workflows:** 1
-- **Last commit:** docs(readme): convert wiki-style links to GitHub links; fix dead targets (2026-12-21)
+- **Last commit:** docs: describe both Arch and Debian base tracks (2026-12-21)
 - **Working tree:** clean
 
 ## Connection status
