@@ -15,7 +15,7 @@
 
 ## Contract
 
-- Provides:  first_boot_provisioning
+- Provides:  `first_boot_provisioning`
 - Depends on:  
 - Interconnect hook: `tools-sigmaos.sh`
 
