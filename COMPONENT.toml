@@ -8,6 +8,7 @@ kind = "system_service"
 version = "0.1.0"
 format = "source"
 id = "sigmaos-provision-owner"
+language = "shell"
 license = "GPL-3.0-or-later"
 description = "SigmaOS first-boot provisioning — keyboard, user account, hostname, and timezone setup"
 
