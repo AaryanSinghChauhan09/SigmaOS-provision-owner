@@ -3,7 +3,7 @@
 # ---
 
 [component]
-name = "sigmaos-provision-owner"
+name = "SigmaOS-provision-owner"
 kind = "system_service"
 version = "0.1.0"
 format = "source"
