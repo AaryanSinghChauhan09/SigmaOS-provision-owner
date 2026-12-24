@@ -7,12 +7,12 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-provision-owner
-- **Description:** SigmaOS first-boot provisioning — keyboard, user account, hostname, and timezone setup
+- **Description:** First-boot provisioning — keyboard, user account, hostname, and timezone setup
 - **Implementation:** 2 shell script(s), ~119 LOC + shell tool(s): `sigmaos-provision-owner`
 - **Language:** shell · **Maturity:** Stable
 - **Tests:** `tests/` present · **CI workflows:** 1
-- **Last commit:** chore(manifest): backfill language field (2026-12-23)
-- **Working tree:** clean
+- **Last commit:** skills: add 10-distro parity benchmarks (2026-12-24)
+- **Working tree:** 4 uncommitted change(s)
 
 ## Connection status
 
